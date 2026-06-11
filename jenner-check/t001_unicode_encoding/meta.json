@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_unicode_encoding",
+  "source_file": "ＸSAS Program'补补补补Ｚ.sas",
+  "source_blob_sha": "e8499dc",
+  "source_commit": "e8499dc",
+  "tier": "real_data",
+  "notes": "Unicode/internationalization stress test: comments covering Latin Extended, CJK (Simplified/Traditional Chinese, Japanese, Korean), Arabic, Hebrew, Cyrillic, Thai, and Latin Extended-B character blocks, followed by a git_init_repo() DATA step. Path substituted from hardcoded SSH remote to a relative local path; the test exercises Jenner's ability to parse and execute a DATA step embedded in a file containing dense Unicode content."
+}
